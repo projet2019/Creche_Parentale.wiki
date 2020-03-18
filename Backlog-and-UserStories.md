@@ -1,4 +1,4 @@
-                                         # ****User story 
+                                         # User story 
 
 
 ## En tant qu’une directrice de la crèche ,
