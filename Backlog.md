@@ -1,4 +1,4 @@
-# Contexte du projet 
+                            # Contexte du projet 
 
 Le client (crêche) souhaite obtenir  une plateforme numérique pour  montrer ses services et activités jusqu’ici  effectuées  par la méthode de communication traditionnelle.
 
