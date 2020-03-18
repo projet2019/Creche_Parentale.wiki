@@ -5,6 +5,6 @@
 
 
 
-Le client : Directrice de la Crèche parentale de LLN
-Les développeurs : Joël Yepgang
-Nadia Mbarushimana
+1. Le client : Directrice de la Crèche parentale de LLN
+2. Les développeurs : * Joël Yepgang
+*Nadia Mbarushimana
