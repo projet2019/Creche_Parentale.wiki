@@ -29,6 +29,6 @@
 
 * J’ai besoin d’avoir une interaction directement avec le personnel afin d’avoir les informations complémentaire.
 
-* En tant qu’un parent ayant un enfant  à la crèche, 
+### En tant qu’un parent ayant un enfant  à la crèche, 
 
 * j’ai besoin de me connecter sur mon espace personnel  afin de consulter la fiche journalière de mon enfant et avoir la possibilité de  faire un feedback , consulter  ma facture du mois .
