@@ -1,9 +1,9 @@
                                                                                                     Projet Web Groupe 13# 
  # Creche Parentale 
 
- Bienvenu  sur notre projet Django site de la  Crèche parentale !
+ ### Bienvenu  sur notre projet Django site de la  Crèche parentale !
 
-Ce dépôt contient le code source de notre projet Crèche parentale . Il est composé essentiellement  de l'ensemble de l'application Django , des templates et des fichiers  statiques qui font tourner le site.
+Ce dépôt contient le code source de notre projet Crèche parentale . Il est composé essentiellement  de l'ensemble de l'application Djan********go , des templates et des fichiers  statiques qui font tourner le site.
 cet application Python Django MVC montre  l'inscription  des parents et des enfants et ainsi que la gestion de la fiche journalière de chaque enfant ainsi que l' Utilisation de Bootstrap & JQuery sur le frontend et démonstration de la gestion des utilisateurs  (Créer / Lire / Mettre à jour / Supprimer) pour chaque objet. Il existe un système de connexion et d'enregistrement, avec un accès réservé aux membres.
 
 Ce readme s'organise ainsi : 
@@ -27,11 +27,11 @@ Le répertoire  **/coreapp** contient tout ce qui est propre à Django et à la 
 
 * le répertoire **migrations** modifient la structure de la base de données.
 
-* Le répertoires public  est composé des répertoires qui contiennent les fichiers statiques. Le répertoire templates contient les répertoires  globales du site. Les sous-répertoires templates des différentes applications contiennent les templates spécifiques à chaque application.
+* Le répertoires **public**  est composé des répertoires qui contiennent les fichiers statiques. Le répertoire templates contient les répertoires  globales du site. Les sous-répertoires templates des différentes applications contiennent les templates spécifiques à chaque application.
 
 
 
-le dossier  data-repo   contient le fichier  db.sql 
+le dossier  data-repo  contient le fichier  db.sql 
  
 le répertoire requirements/base contient les dépendances communes aux différents environnements.
 
