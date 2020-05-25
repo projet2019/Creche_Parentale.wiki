@@ -63,7 +63,6 @@ Le dossier **data-repo** contient le fichier  db.sql
  
 Le répertoire **requirements/base** contient les dépendances communes aux différents environnements.
 
-
 # Documentation
 
  * [Backlog](https://github.com/projet2019/Creche_Parentale/wiki/Backlog)
@@ -95,8 +94,4 @@ Le répertoire **requirements/base** contient les dépendances communes aux diff
 
 
 
-1. Le client : Directrice de la Crèche parentale de LLN
-2. Les développeurs : 
-* Joël Yepgang
 
-*Nadia Mbarushimana
