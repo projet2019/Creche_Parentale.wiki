@@ -10,7 +10,7 @@ Il existe un système de connexion et d'enregistrement, avec un accès réservé
 
 Ce readme s'organise ainsi : 
 
-*  [le contenu du repo](Contenu)
+* le contenu du repo
 
 
 
