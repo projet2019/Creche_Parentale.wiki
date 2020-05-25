@@ -55,9 +55,9 @@ Le répertoire  **/coreapp** contient tout ce qui est propre à Django et à la 
 * Le répertoire **public**  est composé des répertoires qui contiennent les fichiers statiques. Le répertoire templates contient les répertoires  globales du site. Les sous-répertoires templates des différentes applications contiennent les templates spécifiques à chaque application. il contient JQuery & Bootstrap et global.css inclus dans les fichiers.html pour toutes les pages.
 
 
-Le dossier ** data-repo ** contient le fichier  db.sql 
+Le dossier **data-repo** contient le fichier  db.sql 
  
-Le répertoire **requirements/base **contient les dépendances communes aux différents environnements.
+Le répertoire **requirements/base** contient les dépendances communes aux différents environnements.
 
 
 
