@@ -57,7 +57,7 @@ Le répertoire  **/coreapp** contient tout ce qui est propre à Django et à la 
 
 Le dossier ** data-repo ** contient le fichier  db.sql 
  
-Le répertoire **requirements/base **contient les dépendances communes aux différents environnements.
+Le répertoire **requirements/base** contient les dépendances communes aux différents environnements.
 
 
 
