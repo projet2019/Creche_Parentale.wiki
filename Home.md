@@ -11,9 +11,31 @@ Il existe un système de connexion et d'enregistrement, avec un accès réservé
 Ce readme s'organise ainsi : 
 
 * le contenu du repo
+*  Installation
 
+ 
+ # Installation 
 
+1. Créer un virtualenv Python 3.7  et activer 'environnement
+> python -m venv crechevenv
 
+2.  Installer les dépendances
+
+> pip install -r requirements / base.txt
+
+3.  Créer le  projet creche 
+
+> django-admin startproject creche
+> cd /creche 
+> django-admin startproject coreapp
+
+4.  Configurer la base de données mysql dans le fichier settings.py
+
+5.  Dans le dossier creche
+ 
+ > python manage.py runserver 
+
+ 
  # Contenu 
 
 Le répertoire  **/coreapp** contient tout ce qui est propre à Django et à la crèche  :
@@ -30,13 +52,12 @@ Le répertoire  **/coreapp** contient tout ce qui est propre à Django et à la 
 
 * le répertoire **migrations** modifient la structure de la base de données.
 
-* Le répertoires **public**  est composé des répertoires qui contiennent les fichiers statiques. Le répertoire templates contient les répertoires  globales du site. Les sous-répertoires templates des différentes applications contiennent les templates spécifiques à chaque application.
+* Le répertoire **public**  est composé des répertoires qui contiennent les fichiers statiques. Le répertoire templates contient les répertoires  globales du site. Les sous-répertoires templates des différentes applications contiennent les templates spécifiques à chaque application. il contient JQuery & Bootstrap et global.css inclus dans les fichiers.html pour toutes les pages.
 
 
-
-le dossier ** data-repo ** contient le fichier  db.sql 
+Le dossier ** data-repo ** contient le fichier  db.sql 
  
-le répertoire **requirements/base **contient les dépendances communes aux différents environnements.
+Le répertoire **requirements/base **contient les dépendances communes aux différents environnements.
 
 
 
