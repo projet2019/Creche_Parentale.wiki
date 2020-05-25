@@ -3,12 +3,15 @@
 
  ### Bienvenu  sur notre projet Django site de la  Crèche parentale !
 
-Ce dépôt contient le code source de notre projet Crèche parentale . Il est composé essentiellement  de l'ensemble de l'application Djan********go , des templates et des fichiers  statiques qui font tourner le site.
-cet application Python Django MVC montre  l'inscription  des parents et des enfants et ainsi que la gestion de la fiche journalière de chaque enfant ainsi que l' Utilisation de Bootstrap & JQuery sur le frontend et démonstration de la gestion des utilisateurs  (Créer / Lire / Mettre à jour / Supprimer) pour chaque objet. Il existe un système de connexion et d'enregistrement, avec un accès réservé aux membres.
+Ce dépôt contient le code source de notre projet Crèche parentale . Il est composé essentiellement  de l'ensemble de l'application Django , des templates et des fichiers  statiques qui font tourner le site.
+Cet application Python Django (MVT) montre  l'enregistrement des parents ,des enfants ( via login) et  la gestion de la fiche journalière de chaque enfant(dans le daily-report)  ainsi que l' utilisation de Bootstrap & JQuery sur le frontend et démonstration de la gestion des utilisateurs  (Créer / Lire / Mettre à jour / Supprimer) pour chaque objet. 
+
+Il existe un système de connexion et d'enregistrement, avec un accès réservé aux membres.
 
 Ce readme s'organise ainsi : 
 
-*   la description du contenu du repo
+*  [le contenu du repo](Contenu)
+
 
 
  # Contenu 
