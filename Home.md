@@ -68,4 +68,5 @@ le répertoire requirements/base contient les dépendances communes aux différe
 1. Le client : Directrice de la Crèche parentale de LLN
 2. Les développeurs : 
 * Joël Yepgang
+
 *Nadia Mbarushimana
