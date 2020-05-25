@@ -29,11 +29,15 @@ Ce readme s'organise ainsi :
 > cd /creche 
 > django-admin startproject coreapp
 
-4.  Configurer la base de données mysql dans le fichier settings.py
+4. Il faudra créer la base de données 
 
-5.  Dans le dossier creche
- 
- > python manage.py runserver 
+> python app/manage.py migrate
+
+5.  Configurer la base de données mysql dans le fichier settings.py
+
+6.  Dans le dossier crèche
+
+> ./manage.py runserver 
 
  
  # Contenu 
