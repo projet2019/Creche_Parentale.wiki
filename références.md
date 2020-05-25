@@ -1,7 +1,10 @@
 
-
-
-
+https://github.com/StephenValentin/cuisine/blob/master/cuisine/settings.py
+https://github.com/vtempest/Django-Starter
+https://docs.djangoproject.com/fr/3.0/ref/models/instances/
+https://github.com/zigama/rwanda1000/blob/master/api/nutrition/urls.py
+https://github.com/django/djangoproject.com
+https://pypi.org/project/mysqlclient/
 https://www.lafabriquedunet.fr/blog/exemple-cahier-des-charges-site-internet/
 http://www.crecheparentalelln.be/presentation.htm
 https://www.les-petits-poussins.com/fr/galerie-photos-creche
