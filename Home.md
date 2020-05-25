@@ -44,11 +44,7 @@ Ce readme s'organise ainsi :
 
 Le répertoire  **/coreapp** contient tout ce qui est propre à Django et à la crèche  :
 
-* Le répertoire **appmodel/models.py**contient plusieurs classes qui seront sauvegardées dans la base de donnée.Ce répertoire intéragit avec la base de donnée **MYSQL** et à chaque modification dans ce  fichier , les commandes ci-dessous  seront exécutées pour prendre les changements et mettre à jour la base de données.
-
-> python manage.py makemigrations 
-
-> python manage.py migrate  
+* Le répertoire **appmodel/models.py**contient plusieurs classes qui seront sauvegardées dans la base de donnée.Ce répertoire intéragit avec la base de donnée **MYSQL** .
 
 *  Le répertoire  **service** contient  plusieurs  répertoires   qui correspondent  aux instances  trouvant dans le modèle(models.py). Ces instances  contiennent des méthodes personnalisées pour leurs  fonctionnements .
 
