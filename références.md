@@ -14,3 +14,6 @@ https://blog.myagilepartner.fr/index.php/2018/04/04/backlog-produit-du-theme-aux
 https://www.turn-on.fr/blog/bien-rediger-ses-user-stories
 https://www.gradiweb.com/fr/fonctionnalites-a-integrer-site-web-performant/
 
+
+https://docs.djangoproject.com/fr/3.1/ref/csrf/
+
